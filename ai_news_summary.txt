@@ -1,0 +1,36 @@
+SCRAPED HEADLINES
+
+1. Mistral Discovery: Frontier AI in the hands of scientists
+2. Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?
+3. Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments
+4. Endometriosis: A cancer-like phenomenon
+5. Claude won't finish an XSS audit on my own website without “Defense Access”
+6. Bosch launches official heat pump APIs for local and remote access
+7. Claude Opus 5.6 requires data retention by default
+8. Linux on Apple Silicon M1-M6
+9. Ask HN: Are you going to stop using Claude at work?
+10. Ruby 4.1 is the most memory efficient version of Ruby
+
+AI NEWS SUMMARY
+
+**Simple‑language summary**
+
+| # | What the headline means |
+|---|--------------------------|
+| 1 | Scientists are now using a new, very powerful AI system called **Mistral Discovery** for research. |
+| 2 | Anthropic’s newest language model, **Rattle**, is built mostly (about 70 %) from existing open‑source code, with only a small amount of brand‑new code. |
+| 3 | A cyber‑attack hit Japan’s drink maker **Suntory**, forcing it to stop sending out alcohol and food products for a while. |
+| 4 | Doctors say **endometriosis** can behave like cancer, spreading and causing serious damage. |
+| 5 | The AI assistant **Claude** will not run a security test (XSS audit) on a user’s own website unless the user gives it special “defense‑access” permission. |
+| 6 | **Bosch** released official programming interfaces (APIs) that let developers control its heat‑pump units locally or over the internet. |
+| 7 | The newest version of Claude, **Opus 5.6**, now keeps (retains) user data by default unless you turn it off. |
+| 8 | Linux can now run on Apple’s own chips—from the first M1 up through the latest M6—so more people can use Linux on Macs. |
+| 9 | On Hacker News people are asking whether they will stop using Claude at work, hinting at growing concerns or alternatives. |
+|10| **Ruby 4.1** has been released and uses far less memory than earlier Ruby versions, making programs run more efficiently. |
+
+---
+
+### Main topics
+
+1. **Artificial‑intelligence models and policies** (Mistral, Anthropic Rattle, Claude updates, community reaction).  
+2. **Cyber‑security incidents**
